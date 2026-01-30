@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- This tells the browser what kind of characters to use -->
+    <meta charset="UTF-8">
+    <!-- This makes the website look good on phones and tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- This is the title that shows up in the browser tab -->
+    <title>Daphne's Press On Nails</title>
+    <!-- This links to our CSS file for styling -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Shopping cart JavaScript -->
+    <script src="cart.js" defer></script>
+</head>
+<body>
+    <!-- ===== HEADER SECTION ===== -->
+    <!-- This is the top part with the logo and navigation menu -->
+    <header>
+        <h1>💅 Daphne's Press On Nails 💅</h1>
+        <nav>
+            <ul>
+                <!-- These are the menu links that jump to different sections -->
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#designs">My Designs</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#how-to-order">How to Order</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main>
+        <!-- ===== ABOUT US SECTION ===== -->
+        <section id="about">
+            <h2>About Us</h2>
+            <p>Hi! I’m Daphne, and I make awesome custom press-on nails just for you! 🎨✨ Whether it’s for school, a party, or just everyday vibes, I can design anything you want. Every set is handmade with love to match your style and make you feel confident. No salon needed – just press, go, and shine! 💖</p>
+        </section>
+
+        <!-- ===== MY DESIGNS SECTION ===== -->
+        <section id="designs">
+            <h2>My Designs</h2>
+            <!-- Container that holds all the design cards -->
+            <div class="designs-container">
+                <!-- Design Card 1 -->
+                <div class="design-card">
+                    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400" alt="Pink Glitter Nails">
+                    <h3>Pink Glitter ✨</h3>
+                    <p>Sparkly pink nails perfect for any occasion!</p>
+                    <p class="product-price">$150</p>
+                    <button class="buy-now-btn" onclick="buyNow('pink-glitter')">Buy Now 💖</button>
+                </div>
+
+                <!-- Design Card 2 -->
+                <div class="design-card">
+                    <img src="https://iili.io/fF5NacB.md.png" alt="French Tip Nails">
+                    <h3>Classic French 🤍</h3>
+                    <p>Elegant white tips with a natural base.</p>
+                    <p class="product-price">$100</p>
+                    <button class="buy-now-btn" onclick="buyNow('classic-french')">Buy Now 💖</button>
+                </div>
+
+                <!-- Design Card 3 -->
+                <div class="design-card">
+                    <img src="https://iili.io/fF5h09n.md.png" alt="Rainbow Nails">
+                    <h3>Rainbow Dreams 🌈</h3>
+                    <p>Colorful and fun for the bold fashionista!</p>
+                    <p class="product-price">$200</p>
+                    <button class="buy-now-btn" onclick="buyNow('rainbow-dreams')">Buy Now 💖</button>
+                </div>
+
+                <!-- Design Card 4 -->
+                <div class="design-card">
+                    <img src="https://iili.io/KLFJUiJ.md.png" alt="Pastel Nails">
+                    <h3>Pastel Paradise 🦄</h3>
+                    <p>Soft pastels that are sweet and dreamy.</p>
+                    <p class="product-price">$150</p>
+                    <button class="buy-now-btn" onclick="buyNow('pastel-paradise')">Buy Now 💖</button>
+                </div>
+
+                <!-- Design Card 5 -->
+                <div class="design-card">
+                    <img src="https://iili.io/fF5sOwx.md.png" alt="Marble Nails">
+                    <h3>Marble Magic 💎</h3>
+                    <p>Trendy marble design that looks luxurious.</p>
+                    <p class="product-price">$200</p>
+                    <button class="buy-now-btn" onclick="buyNow('marble-magic')">Buy Now 💖</button>
+                </div>
+
+                <!-- Design Card 6 -->
+                <div class="design-card">
+                    <img src="https://iili.io/fHTj6lf.md.png" alt="Butterfly Nails">
+                    <h3>Butterfly Beauty 🦋</h3>
+                    <p>Delicate butterflies for a whimsical touch.</p>
+                    <p class="product-price">$150</p>
+                    <button class="buy-now-btn" onclick="buyNow('butterfly-beauty')">Buy Now 💖</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PRICING SECTION ===== -->
+         <!-- ===== PRICING SECTION ===== -->
+         <section id="pricing">
+            <h2>Pricing</h2>
+            <!-- Timeline-based pricing -->
+            <div class="pricing-timeline">
+                <div class="timeline-track" aria-hidden="true"></div>
+                <div class="timeline-step">
+                    <img class="step-image" src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=600" alt="Sample nails for $100">
+                    <div class="step-price">$100</div>
+                    <div class="step-caption">Simple</div>
+                </div>
+                <div class="timeline-step">
+                    <img class="step-image" src="https://iili.io/KL3bc9n.md.png" alt="Sample nails for $150">
+                    <div class="step-price">$150</div>
+                </div>
+                <div class="timeline-step">
+                    <img class="step-image" src="https://iili.io/KL34ReV.md.png" alt="Sample nails for $200">
+                    <div class="step-price">$200</div>
+                    <div class="step-caption">Complex</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== HOW TO ORDER SECTION ===== -->
+        <section id="how-to-order">
+            <h2>How to Order</h2>
+            <!-- Container for ordering steps -->
+            <div class="steps-container">
+                <!-- Step 1 -->
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Choose Your Design</h3>
+                    <p>Pick any custom design!</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Message Me</h3>
+                    <p>Email me via the email daphnenehung@gmail.com, or contact me through friends and family!</p>
+                </div>
+
+                 <!-- Step 3 -->
+                 <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>What To Put In The Message</h3>
+                    <p>Attatch a photo of your dream nails, along with a photo of your nails with a coin beside it for sizing. Don't worry, a sample message is attatched down below!</p>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Payment</h3>
+                    <p>Pay with cash when I see you or through friends and family.</p>
+                </div>
+                
+                <!-- Step 5 -->
+                <div class="step-card">
+                    <div class="step-number">5</div>
+                    <h3>Get Your Nails!</h3>
+                    <p>I'll deliver your beautiful nails within 2 weeks time! You will get a confirmation after order about design and price, a picture of the finished product, and lastly a confirmation about delivery method. </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="sample">
+            <h2>Sample Message</h2>
+            <!-- Container for sample message image -->
+            <div class="sample-container">
+                <a href="https://iili.io/K4T6E8P.png"><img src="https://iili.io/K4T6E8P.png" alt="image" border="0"></a>
+            </div>
+        </section>
+
+
+        <!-- ===== REVIEWS SECTION ===== -->
+        <section id="reviews">
+            <h2>Reviews</h2>
+            <!-- Container for customer reviews -->
+            <div class="reviews-container">
+                <!-- Review 1 -->
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"OMG these nails are SO cute! They lasted a whole week and everyone at school asked where I got them!"</p>
+                    <p class="reviewer-name">- Sarah M.</p>
+                </div>
+                
+                <!-- Review 2 -->
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Daphne made me custom nails for my birthday party and they were PERFECT! She's so talented!"</p>
+                    <p class="reviewer-name">- Emily R.</p>
+                </div>
+                
+                <!-- Review 3 -->
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Best press-ons ever! Easy to apply and they look professional. Way better than store-bought!"</p>
+                    <p class="reviewer-name">- Jessica L.</p>
+                </div>
+                
+                <!-- Review 4 -->
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"I get so many compliments! Daphne is super nice and her prices are amazing!"</p>
+                    <p class="reviewer-name">- Madison K.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>💖 Made with love by Daphne 💖</p>
+        <p>&copy; 2024 Daphne's Press On Nails. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
